@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Fatima Nadeem</title>
+<meta name="description" content="Brand projects, graphic design work, reels and design services by Fatima Nadeem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<script src="data/content.js"></script>
+<script src="js/defaults.js"></script>
+<script src="js/site.js"></script>
+</head>
+<body>
+<div class="glow" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html" data-k="site.name" data-l="Site name (menu and footer)">Fatima Nadeem</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html" class="on">Portfolio</a>
+    <a href="awards.html">Awards</a>
+    <a href="contact.html" class="pill">Contact</a>
+  </nav>
+</header>
+
+<main>
+<header class="phead"><h1 data-k="portfolio.title" data-l="Main heading">Portfolio</h1><p data-k="portfolio.lead" data-l="Introduction" data-ml="1">Brand collaborations, graphic design and short-form content. Items marked Placeholder will be replaced with Fatima's finished work.</p></header>
+<nav class="subnav" aria-label="Portfolio sections"><a href="#brands" class="on">Brand projects</a><a href="#graphics">Graphic design</a><a href="#reels">Reels</a></nav>
+<section class="psec" id="brands"><h2 class="rv" data-k="portfolio.h1" data-l="Brands heading">Brand projects and collaborations</h2><p class="intro rv" data-k="portfolio.i1" data-l="Brands intro">Select a project to browse every design made for that brand.</p><div id="brandList"></div></section>
+<section class="psec" id="graphics"><h2 class="rv" data-k="portfolio.h2" data-l="Graphic design heading">Social media and graphic design</h2><div id="chips" role="group" aria-label="Filter designs"></div><div id="masonry"></div></section>
+<section class="psec" id="reels"><h2 class="rv" data-k="portfolio.h3" data-l="Reels heading">Reels and creative content</h2><p class="intro rv" data-k="portfolio.i3" data-l="Reels intro">Short-form video, including AI-assisted content. Select a reel to play it.</p><div id="reelRow"></div></section>
+<section class="cta rv"><h2 data-k="portfolio.cta_h" data-l="Closing heading">Like what you see?</h2><p data-k="portfolio.cta_p" data-l="Closing text" data-ml="1">Tell me about your project and I will send ideas and a clear plan.</p><a class="btn" href="contact.html" data-k="portfolio.cta_b" data-l="Closing button">Contact Me</a></section>
+</main>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Design viewer"><button class="lbb" id="lbClose" aria-label="Close">&times;</button><button class="lbb" id="lbPrev" aria-label="Previous">&#8249;</button><div id="lbStage"></div><button class="lbb" id="lbNext" aria-label="Next">&#8250;</button><div id="lbCap"></div></div>
+<footer>
+  <div class="fl"><a class="logo" href="index.html" data-k="site.name" data-l="Site name (menu and footer)">Fatima Nadeem</a><p data-k="site.footer" data-l="Footer tagline">Graphic designer for brands that want to be remembered.</p></div>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="awards.html">Awards</a><a href="contact.html">Contact</a></nav>
+  <div class="soc">
+    <a href="#" data-s="instagram" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+    <a href="#" data-s="behance" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M3 7h5a2.5 2.5 0 010 5H3zM3 12h6a2.5 2.5 0 010 5H3zM14 8h6M14 14a3 3 0 006 0 3 3 0 00-6 0z"/></svg></a>
+    <a href="#" data-s="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 9v10M5 5v.01M10 19V9m0 4a4 4 0 018 0v6"/></svg></a>
+  </div>
+  <p class="copy">&copy; 2026 Fatima Nadeem. All rights reserved.</p>
+</footer>
+<script src="js/apply.js"></script>
+<script src="js/portfolio-data.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/contact-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
