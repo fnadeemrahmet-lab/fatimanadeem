@@ -1,0 +1,4 @@
+# Nobody can open the login settings or attempt log from the browser.
+<FilesMatch "^(config\.php|attempts\.json)$">
+  Require all denied
+</FilesMatch>
