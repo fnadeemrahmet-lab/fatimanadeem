@@ -1,0 +1,18 @@
+.shead{padding:9rem 7vw 2rem}
+.shead h1{font-size:clamp(2.8rem,6.5vw,5.2rem)}
+.shead .lead{margin-top:1.2rem;max-width:54ch}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;padding:2rem 7vw 5rem}
+.svc-card{position:relative;display:flex;flex-direction:column;padding:2rem 1.8rem;border:1px solid var(--ln);border-radius:24px;background:rgba(var(--card-rgb),.75);transition:transform .35s,border-color .35s,box-shadow .35s}
+.svc-card:hover{transform:translateY(-8px);border-color:rgba(var(--gold-rgb),.45);box-shadow:0 22px 60px -26px rgba(var(--gold-rgb),.6),0 0 40px -22px rgba(var(--blue-rgb),.6)}
+.ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:1.3rem;background:radial-gradient(circle at 30% 20%,rgba(var(--gold-rgb),.28),rgba(var(--blue-rgb),.14));border:1px solid var(--ln)}
+.ic svg{width:28px;height:28px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc-card h3{font:700 1.3rem/1.25 var(--d);margin-bottom:.6rem}
+.svc-card p{color:var(--mu);flex:1}
+.price{display:flex;justify-content:space-between;align-items:center;margin-top:1.6rem;padding-top:1.1rem;border-top:1px solid var(--ln);font-weight:600}
+.price span{color:var(--mu);font-weight:500;font-size:.92rem}
+.price a{color:var(--gold)}.price a:hover{text-decoration:underline}
+.price b{font:700 1.25rem var(--d);color:var(--tx)}
+.snote{padding:0 7vw 2rem;color:var(--mu);font-size:.92rem}
+@media(max-width:900px){.sv{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.sv{grid-template-columns:1fr;padding-inline:6vw}.shead,.snote{padding-inline:6vw}}
+.simg{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;margin-bottom:1.1rem}
